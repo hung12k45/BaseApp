@@ -15,4 +15,12 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.16" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\BaseApp.Application\BaseApp.Application.csproj" />
+    <ProjectReference Include="..\BaseApp.Data.EF\BaseApp.Data.EF.csproj" />
+    <ProjectReference Include="..\BaseApp.Data\BaseApp.Data.csproj" />
+    <ProjectReference Include="..\BaseApp.Infrastructure\BaseApp.Infrastructure.csproj" />
+    <ProjectReference Include="..\BaseApp.Utilities\BaseApp.Utilities.csproj" />
+  </ItemGroup>
+
 </Project>
