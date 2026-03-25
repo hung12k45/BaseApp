@@ -8,9 +8,9 @@
 
   <ItemGroup>
     <Folder Include="Implementation\" />
+    <Folder Include="Interfaces\" />
     <Folder Include="ViewModels\" />
     <Folder Include="AutoMapper\" />
-    <Folder Include="Interfaces\" />
   </ItemGroup>
 
   <ItemGroup>
